@@ -1,0 +1,19 @@
+model: gtan
+enc:
+  in_dim: auto
+  hid_dim: 256
+  out_dim: 1
+  dropout: 0.5
+  heads: 4
+  depth: 2
+risk:
+  use_risk_embed: true
+  num_risk_states: 3
+  risk_embed_dim: 16
+  center_masking: true
+temporal:
+  k_neighbors: 6
+  direction: in
+opt:
+  lr: 3.0e-4
+  weight_decay: 1.0e-5

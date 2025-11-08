@@ -1,0 +1,11 @@
+model: rgcn
+gnn:
+  in_dim: auto
+  hid_dim: 128
+  out_dim: 1
+  num_layers: 2
+  dropout: 0.5
+  rel_names: auto
+opt:
+  lr: 3.0e-4
+  weight_decay: 1.0e-5
